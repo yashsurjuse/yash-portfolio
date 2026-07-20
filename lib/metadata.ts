@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 
 export const siteConfig = {
-  name: "Portfolio",
-  description:
-    "My personal portfolio website built with Next.js, Tailwind CSS, and TypeScript.",
-  url: "https://example.com",
+  name: "Yash's Portfolio",
+  description: "My personal portfolio",
+  url: "https://yashsurjuse.dev",
   ogImage: "/og-image.png",
   creator: "@yourhandle",
   authors: [

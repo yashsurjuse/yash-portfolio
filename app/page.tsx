@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
   ...createMetadata({
-    description: `Welcome to ${siteConfig.name}. ${siteConfig.description}`,
+    description: siteConfig.description,
     path: "/",
   }),
   title: { absolute: "Yash Surjuse - Personal Portfolio" },

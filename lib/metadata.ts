@@ -72,8 +72,8 @@ export const baseMetadata: Metadata = {
     creator: siteConfig.creator,
   },
   icons: {
-    icon: "/icon.jpg",
-    apple: "/apple-icon.jpg",
+    icon: "/favicon.jpg",
+    apple: "/favicon.jpg",
   },
   manifest: "/site.webmanifest",
 };

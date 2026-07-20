@@ -9,7 +9,7 @@ import type { ReactNode } from "react";
 import { FadeIn } from "@/components/ui/motion-primitives";
 
 const COMMIT_HASH = "v1";
-const BUILD_DATE = "13 Jul 2026";
+const BUILD_DATE = "20 Jul 2026";
 
 type IconType = ComponentType<SVGProps<SVGSVGElement>>;
 
